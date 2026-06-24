@@ -1,0 +1,12 @@
+建议配图顺序：
+
+1. assets/cover_x_post.jpg
+2. assets/effect_01.png
+3. assets/effect_03.png
+4. assets/effect_10.png
+
+备用图：
+
+- assets/effect_02.png
+- assets/effect_09.png
+- assets/effect_14.png
